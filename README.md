@@ -14,6 +14,7 @@ I design and direct software built with AI coding agents, from first sketch to a
 
 **Try something**
 
+- [Effects Sandbox](https://m1st3r4nd3rs0n.github.io/effects-sandbox/) — 18 live web effects with sliders and code to copy
 - [Pattern Studio](https://m1st3r4nd3rs0n.github.io/pattern-studio/) — seamless patterns and rugs at real print size
 - [Watermark Studio](https://m1st3r4nd3rs0n.github.io/watermark-studio/) — watermark a whole batch of images in the browser
 - [Soundbeats](https://m1st3r4nd3rs0n.github.io/soundbeats/) — a beat-reactive music visualiser
