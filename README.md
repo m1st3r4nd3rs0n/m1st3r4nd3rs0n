@@ -12,8 +12,17 @@ I design and direct software built with AI coding agents, from first sketch to a
 - **Dashboards** — mobile-first order and delivery tracking, live data panels
 - **Security tooling** — local pentest utilities for authorized testing
 
+**Try something**
+
+- [Pattern Studio](https://m1st3r4nd3rs0n.github.io/pattern-studio/) — seamless patterns and rugs at real print size
+- [Watermark Studio](https://m1st3r4nd3rs0n.github.io/watermark-studio/) — watermark a whole batch of images in the browser
+- [Soundbeats](https://m1st3r4nd3rs0n.github.io/soundbeats/) — a beat-reactive music visualiser
+- [Fluid Cursor](https://m1st3r4nd3rs0n.github.io/fluid-cursor/) — smoke that follows your mouse
+
+[See all the demos](https://m1st3r4nd3rs0n.github.io/demos/)
+
 **How I work**
 
 Plan with several agents, reconcile into one spec, then build chunk by chunk with a working build at every step.
 
-Most of my work lives in private repos. Ask and I'll walk you through it.
+My bigger projects live in private repos. Ask and I'll walk you through it.
